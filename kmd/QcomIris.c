@@ -2395,7 +2395,7 @@ static void iris_cleanup_hw(IRIS_EXT *e) {
 
 static NTSTATUS IrisStartDevice(IRIS_EXT *e, const CM_RES_LIST_MIN *trans) {
     klog_reset(&g_IrisLog);
-    klog_str(&g_IrisLog, "=== QcomIris v2.6.1.0 (SM8550 Iris v3 Hardware Video Decoder & Encoder) ===\r\n");
+    klog_str(&g_IrisLog, "=== QcomIris v2.6.2.0 (SM8550 Iris v3 Hardware Video Decoder & Encoder) ===\r\n");
 
     e->sess_ops.context         = e;
     e->sess_ops.send            = sess_send_cb;
